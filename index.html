@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+        <meta charset="UTF-8">
+        <title>Sobre mi</title>
+        <style>
+            body{
+                background-color: #F0F2BD;
+                font-family:Georgia, 'Times New Roman', Times, serif;
+                margin: 0;
+                padding: 0;
+            }
+            header{
+                background-image: url("images/header2.jpg");
+                background-repeat: no-repeat;
+                background-size: cover;
+                color: white;
+                text-align: center;
+                padding: 20px;
+            }
+            footer{
+                background-color: #74512D;
+                color: white;
+                padding: 20px;
+                text-align: center;
+            }
+            nav ul{
+                list-style: none;
+                padding:0;
+            }
+            nav ul li{
+                display: inline;
+                margin: 0px 20px;
+            }
+            nav ul li a{
+                text-decoration: none;
+                color: white;
+                font-weight: bold;
+                font-size: small;
+            }
+            main{
+                padding: 5%;
+            }
+            section,article,aside{
+                background-color: #BF9264;
+                color:white;
+                padding: 20px;
+                margin-bottom: 20px;
+                border-radius: 15px;
+                box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
+            }
+            h2,h3{
+                text-align: center;
+            }
+            #fotos{
+                text-align: center;
+            }
+            #fotos img{
+                width: 40%;
+                border-radius: 10px;
+                padding-bottom: 10px;
+            }
+            #fotos section{
+                display: inline;
+            }
+            #tabla{
+                text-align: center;
+            }
+            #tabla table{
+                display: inline-block;
+            }
+            #video{
+                text-align: center;
+            }
+            .fa-brands{
+                color: white;
+                font-size: 1.5em;
+            }
+        </style>
+    </head>
+    <body>
+        <header>
+            <h1>&starf; Sobre mí &starf;</h1>
+            <nav>
+                <ul>
+                    <li><a href="#autobiografia">Autobiografía</a></li>
+                    <li><a href="#tabla">Datos generales</a></li>
+                    <li><a href="#hobbies">Hobbies</a></li>
+                    <li><a href="#gustos-preferencias">Gustos y preferencias</a></li>
+                    <li><a href="#fotos">Fotografías</a></li>
+                    <li><a href="#logro">Logro feliz</a></li>
+                    <li><a href="#video">Video</a></li>
+                </ul>
+            </nav>
+
+        </header>
+        <br>
+        <main>
+            <article id="autobiografia">
+                <h2>Autobiografía</h2>
+                <p>Hola, mi nombre es <em>Daniela Díaz Hernández</em>.</p>
+                <p>Nací el 28 de junio del 2006 en Estados Unidos y a la edad de 2 años; mis papás y yo nos vinimos a vivir a México.
+                Actualmente tengo 19 años y estoy estudiando la carrera de <em>desarrollo de software</em> en la UTL.
+                Siempre me he caracterizado por mi gusto por las matemáticas y por tratar de encontrar soluciones lógicas a los problemas, 
+                tal vez ese fue el mótivo para elegir la carrera que estoy estudiando, además de que desde preparatoria he estudiado programación.</p>
+            </article>
+            <br>
+            <section id="tabla">
+                <h3>Datos generales</h3>
+                <table border="1">
+                    <thead>
+                        <tr>
+                            <th>Nombre</th>
+                            <th>Fecha de nacimiento</th>
+                            <th>Lugar de nacimiento</th>
+                            <th>Preparatoria</th>
+                            <th>Universidad</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Daniela Díaz Hernández</td>
+                            <td>28/06/2006</td>
+                            <td>Estados Unidos</td>
+                            <td>CETis No. 77</td>
+                            <td>UTL</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+            <br>
+                <section id="hobbies">
+                <h3>Hobbies</h3>
+                <ul>
+                    <li><b>Escuchar música:</b> Me gusta escuchar música de cualquier tipo de genero, especialmente aquellas que tienen un ritmo alegre.</li>
+                    <li><b>Bailar:</b> Precisamente la música siempre me hace bailar y me pone de buen humor.</li>
+                    <li><b>Hacer postres:</b> Recientemente empecé a preparar algunos postres y me he sentido contenta con los resultados finales.</li>
+                    <li><b>Programar:</b> Programar es una actividad que me mantiene entrenida por bastante tiempo.</li>
+                    <li><b>Leer:</b> Me gusta leer libros de fantasía y articulos sobre la naturaleza, tecnología y salud.</li>
+                </ul>
+            </section>
+            <br>
+            <section id="gustos-preferencias">
+                <h3>Gustos y preferencias</h3>
+                <ul>
+                    <li>Amo los animales, sobre todo los gatos, desde pequeña siempre he tenido gatitos.</li>
+                    <li>Me encantan las alitas de pollo picosas, son lo mejor.</li>
+                    <li>Me gusta mucho bailar, no soy muy buena pero lo intento, simplemente dejo que el ritmo me guíe.</li>
+                    <li>Disfruto muchisimo pasar tiempo con mi familia y mi novio, son esos momentos cuando puedo estar en paz.</li>
+                </ul>
+            </section>
+            <br>
+            <section id="fotos">
+                <h3>Algunas fotografías mías</h3>
+                <section>
+                    <img src="images/fotoFamilia1.jpeg" alt="">
+                    <img src="images/fotoFamilia2.jpeg" alt="">
+                </section>
+                <section>
+                    <img src="images/fotoFamilia3.jpeg" alt="">
+                    <img src="images/fotoFamilia4.jpeg" alt="">
+                </section>
+                <section>
+                    <img src="images/fotoFamilia5.jpeg" alt="">
+                    <img src="images/fotoFamilia6.jpeg" alt="">
+                </section>
+                <section>
+                    <img src="images/fotoFamilia7.jpeg" alt="">
+                    <img src="images/fotoFamilia8.jpeg" alt="">
+                </section>
+                <section>
+                    <img src="images/fotoFamilia9.jpeg" alt="">
+                    <img src="images/fotoFamilia10.jpeg" alt="">
+                </section>
+            </section>
+            <br>
+            <aside id="logro">
+                <h3>Mi logro feliz</h3>
+                <p>En 2021, cuando entré a 2do. semestre de preparatoria colaboré con muchos compañeros de otras carreras para desarrollar una empresa de joyas:</p>
+                <ol>
+                    <li>Los de <i>Administración de Recursos Humanos</i> crearon una empresa.</li>
+                    <li>Los de <i>Laboratorista Químico </i> crearon los cristales. </li>
+                    <li>Los de <i>Producción Industrial</i> ensamblaron las joyas. </li>
+                    <li>Por último nosotros de <i>Programación</i> creamos un video mostrando todo el trabajo realizado.</li>
+                </ol>
+               <p>En esa ocasión me sentí muy feliz porque el video que hicimos fue el elegido para presentarse en la escuela. </p>
+            </aside>
+            <aside id="video">
+                <h3>Video</h3>
+                 <iframe width="560" height="315" src="https://www.youtube.com/embed/WjrBFY31V7s?si=P9rS-rIQBiZYWN_w" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </aside>
+        </main>
+        <footer>
+            <p> &copy; Daniela Díaz Hernández | Contacto: diazhernandezdaniela36@gmail.com</p>
+            <nav>
+                <a href="https://github.com/danieladdh" target="_blank"><i class="fa-brands fa-github"></i></a>
+                <a href="https://www.youtube.com/@diazhernandezdaniela1517" target="_blank"><i class="fa-brands fa-youtube"></i></a>
+            </nav>
+        </footer>
+    </body>
+</html>
